@@ -33,18 +33,32 @@ void factorial_sum() {
     (void)acc;
 }
 
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
 extern "C" int sable_prism();
-extern "C" void silver_willow();
-extern "C" void swift_ripple();
-extern "C" void ivory_summit();
+extern "C" void mellow_cove();
+extern "C" void prime_bridge();
 
 int main() {
     vector_reverse();
     divisor_count();
     count_down();
     factorial_sum();
-    silver_willow();
-    swift_ripple();
-    ivory_summit();
+    integer_sqrt();
+    digit_count();
+    mellow_cove();
+    prime_bridge();
     return sable_prism();
 }
