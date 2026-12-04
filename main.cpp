@@ -20,24 +20,11 @@ void divisor_count() {
     (void)count;
 }
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void factorial_sum() {
     int acc = 0;
     int fact = 1;
     for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
     (void)acc;
-}
-
-void integer_sqrt() {
-    int n = 50;
-    int root = 0;
-    while ((root + 1) * (root + 1) <= n) root += 1;
-    (void)root;
 }
 
 void digit_count() {
@@ -48,17 +35,15 @@ void digit_count() {
 }
 
 extern "C" int sable_prism();
-extern "C" void mellow_cove();
-extern "C" void prime_bridge();
+extern "C" void ivory_vale();
+extern "C" void radiant_beacon();
 
 int main() {
     vector_reverse();
     divisor_count();
-    count_down();
     factorial_sum();
-    integer_sqrt();
     digit_count();
-    mellow_cove();
-    prime_bridge();
+    ivory_vale();
+    radiant_beacon();
     return sable_prism();
 }
